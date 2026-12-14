@@ -1,0 +1,192 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "07a80dd50de915ffe3b0",
+  "position": {
+    "x": 24,
+    "y": 560,
+    "width": 1312,
+    "height": 220,
+    "z": 11000,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'File de traitement'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#103838'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Controles"
+                    }
+                  },
+                  "Property": "id_ot"
+                }
+              },
+              "queryRef": "Controles.id_ot",
+              "nativeQueryRef": "id_ot"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Controles"
+                    }
+                  },
+                  "Property": "source"
+                }
+              },
+              "queryRef": "Controles.source",
+              "nativeQueryRef": "source"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Controles"
+                    }
+                  },
+                  "Property": "site"
+                }
+              },
+              "queryRef": "Controles.site",
+              "nativeQueryRef": "site"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Controles"
+                    }
+                  },
+                  "Property": "motif"
+                }
+              },
+              "queryRef": "Controles.motif",
+              "nativeQueryRef": "motif"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Controles"
+                    }
+                  },
+                  "Property": "responsable"
+                }
+              },
+              "queryRef": "Controles.responsable",
+              "nativeQueryRef": "responsable"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Controles"
+                    }
+                  },
+                  "Property": "statut"
+                }
+              },
+              "queryRef": "Controles.statut",
+              "nativeQueryRef": "statut"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Controles"
+                    }
+                  },
+                  "Property": "Constats"
+                }
+              },
+              "queryRef": "Controles.Constats",
+              "nativeQueryRef": "Constats"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

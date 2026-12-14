@@ -1,0 +1,76 @@
+﻿source;id_ot;motif;site;contrat;responsable;statut
+Interventions;OT-0016;Statut contradictoire;Érable;Ouest;Planification;À instruire
+Interventions;OT-0049;Site inconnu;;;Référentiel;À instruire
+Interventions;OT-0054;Échéance ou champ invalide;Frêne;Ouest;Planification;À instruire
+Interventions;OT-0482;Doublon exact;Lilas;Est;Exploitation;Écarté
+Heures;OT-0016;OT écarté;;;Gestion des temps;À instruire
+Heures;OT-0049;OT écarté;;;Gestion des temps;À instruire
+Heures;OT-0054;OT écarté;;;Gestion des temps;À instruire
+Heures;OT-9999;Heures orphelines;;;Gestion des temps;À instruire
+Rapprochement;OT-0001;Saisie absente;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0010;Écart de saisie;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0019;Écart de saisie;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0028;Écart de saisie;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0037;Écart de saisie;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0042;Saisie absente;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0046;Écart de saisie;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0055;Écart de saisie;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0064;Écart de saisie;Érable;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0073;Écart de saisie;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0082;Écart de saisie;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0083;Saisie absente;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0091;Écart de saisie;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0100;Écart de saisie;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0109;Écart de saisie;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0118;Écart de saisie;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0124;Saisie absente;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0127;Écart de saisie;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0136;Écart de saisie;Érable;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0145;Écart de saisie;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0154;Écart de saisie;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0163;Écart de saisie;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0165;Saisie absente;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0172;Écart de saisie;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0181;Écart de saisie;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0190;Écart de saisie;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0199;Écart de saisie;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0206;Saisie absente;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0208;Écart de saisie;Érable;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0217;Écart de saisie;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0226;Écart de saisie;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0235;Écart de saisie;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0244;Écart de saisie;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0247;Saisie absente;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0253;Écart de saisie;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0262;Écart de saisie;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0271;Écart de saisie;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0280;Écart de saisie;Érable;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0288;Saisie absente;Érable;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0289;Écart de saisie;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0298;Écart de saisie;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0307;Écart de saisie;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0316;Écart de saisie;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0325;Écart de saisie;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0329;Saisie absente;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0334;Écart de saisie;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0343;Écart de saisie;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0352;Écart de saisie;Érable;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0361;Écart de saisie;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0370;Saisie absente;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0379;Écart de saisie;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0388;Écart de saisie;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0397;Écart de saisie;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0406;Écart de saisie;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0411;Saisie absente;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0415;Écart de saisie;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0424;Écart de saisie;Érable;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0433;Écart de saisie;Orme;Est;Gestion des temps;À instruire
+Rapprochement;OT-0442;Écart de saisie;Lilas;Est;Gestion des temps;À instruire
+Rapprochement;OT-0451;Écart de saisie;Aulne;Est;Gestion des temps;À instruire
+Rapprochement;OT-0452;Saisie absente;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0460;Écart de saisie;If;Est;Gestion des temps;À instruire
+Rapprochement;OT-0469;Écart de saisie;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0478;Écart de saisie;Frêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0487;Écart de saisie;Chêne;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0493;Saisie absente;Pin;Ouest;Gestion des temps;À instruire
+Rapprochement;OT-0496;Écart de saisie;Érable;Ouest;Gestion des temps;À instruire

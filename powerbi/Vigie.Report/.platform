@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Vigie"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "574b6a04-fa42-5aa9-9dcb-b4876c5ea86b"
+  }
+}

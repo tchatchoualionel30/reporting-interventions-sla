@@ -1,0 +1,206 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "336d0f485a97d1e10f2e",
+  "position": {
+    "x": 24,
+    "y": 560,
+    "width": 1312,
+    "height": 220,
+    "z": 13000,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Suivi par contrat et par site'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#103838'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sites"
+                    }
+                  },
+                  "Property": "contrat"
+                }
+              },
+              "queryRef": "Sites.contrat",
+              "nativeQueryRef": "contrat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sites"
+                    }
+                  },
+                  "Property": "site"
+                }
+              },
+              "queryRef": "Sites.site",
+              "nativeQueryRef": "site"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sites"
+                    }
+                  },
+                  "Property": "priorite"
+                }
+              },
+              "queryRef": "Sites.priorite",
+              "nativeQueryRef": "priorite"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "OT dus"
+                }
+              },
+              "queryRef": "Interventions.OT dus",
+              "nativeQueryRef": "OT dus"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "Clos à temps"
+                }
+              },
+              "queryRef": "Interventions.Clos à temps",
+              "nativeQueryRef": "Clos à temps"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "Respect des délais"
+                }
+              },
+              "queryRef": "Interventions.Respect des délais",
+              "nativeQueryRef": "Respect des délais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "Hors délai"
+                }
+              },
+              "queryRef": "Interventions.Hors délai",
+              "nativeQueryRef": "Hors délai"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "Arriéré"
+                }
+              },
+              "queryRef": "Interventions.Arriéré",
+              "nativeQueryRef": "Arriéré"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Vigie"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e1136afc-7163-516d-afe5-6db1f3d9611a"
+  }
+}

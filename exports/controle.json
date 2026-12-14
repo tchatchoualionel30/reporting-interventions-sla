@@ -1,0 +1,13 @@
+{
+  "etat": "À contrôler",
+  "par_regle": {
+    "Statut contradictoire": 1,
+    "Site inconnu": 1,
+    "Échéance ou champ invalide": 1,
+    "Doublon exact": 1,
+    "OT écarté": 3,
+    "Heures orphelines": 1,
+    "Saisie absente": 13,
+    "Écart de saisie": 54
+  }
+}

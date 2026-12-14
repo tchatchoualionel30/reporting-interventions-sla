@@ -1,0 +1,206 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "74a1ffaf6b343af5dd2c",
+  "position": {
+    "x": 24,
+    "y": 560,
+    "width": 1312,
+    "height": 220,
+    "z": 13000,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Interventions individuelles'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#103838'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Periodes"
+                    }
+                  },
+                  "Property": "mois"
+                }
+              },
+              "queryRef": "Periodes.mois",
+              "nativeQueryRef": "mois"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sites"
+                    }
+                  },
+                  "Property": "site"
+                }
+              },
+              "queryRef": "Sites.site",
+              "nativeQueryRef": "site"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "ordre"
+                }
+              },
+              "queryRef": "Interventions.ordre",
+              "nativeQueryRef": "ordre"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "echeance"
+                }
+              },
+              "queryRef": "Interventions.echeance",
+              "nativeQueryRef": "echeance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "date_cloture"
+                }
+              },
+              "queryRef": "Interventions.date_cloture",
+              "nativeQueryRef": "date_cloture"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "cause"
+                }
+              },
+              "queryRef": "Interventions.cause",
+              "nativeQueryRef": "cause"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "Heures prévues"
+                }
+              },
+              "queryRef": "Interventions.Heures prévues",
+              "nativeQueryRef": "Heures prévues"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Interventions"
+                    }
+                  },
+                  "Property": "Heures saisies"
+                }
+              },
+              "queryRef": "Interventions.Heures saisies",
+              "nativeQueryRef": "Heures saisies"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "name": "Vigie",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "fr-FR",
+    "sourceQueryCulture": "fr-FR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Interventions",
+        "lineageTag": "18119b71-8c14-51b8-9c68-5607448e14a1",
+        "columns": [
+          {
+            "name": "mois",
+            "dataType": "string",
+            "sourceColumn": "mois",
+            "summarizeBy": "none",
+            "lineageTag": "7500a1c0-7d3f-5354-8ee4-4d9b6ba49030"
+          },
+          {
+            "name": "arret",
+            "dataType": "string",
+            "sourceColumn": "arret",
+            "summarizeBy": "none",
+            "lineageTag": "ca95da53-9cec-55f8-948b-6b5d4197a65f"
+          },
+          {
+            "name": "site",
+            "dataType": "string",
+            "sourceColumn": "site",
+            "summarizeBy": "none",
+            "lineageTag": "a7683a95-49e6-5fda-a4b0-6b755a44a28b"
+          },
+          {
+            "name": "ordre",
+            "dataType": "string",
+            "sourceColumn": "ordre",
+            "summarizeBy": "none",
+            "lineageTag": "f10c4a3f-6d22-521d-8173-70b0660aa289"
+          },
+          {
+            "name": "echeance",
+            "dataType": "string",
+            "sourceColumn": "echeance",
+            "summarizeBy": "none",
+            "lineageTag": "094e694c-cc34-5515-b568-6eeaf4ac35c1"
+          },
+          {
+            "name": "date_cloture",
+            "dataType": "string",
+            "sourceColumn": "date_cloture",
+            "summarizeBy": "none",
+            "lineageTag": "08069066-62d0-5b4d-8af2-51a17209dac0"
+          },
+          {
+            "name": "cause",
+            "dataType": "string",
+            "sourceColumn": "cause",
+            "summarizeBy": "none",
+            "lineageTag": "c9ca6ded-4622-54a5-ba97-99cd5c03a6dc"
+          },
+          {
+            "name": "du",
+            "dataType": "int64",
+            "sourceColumn": "du",
+            "summarizeBy": "none",
+            "lineageTag": "dd84764b-2b0f-5f05-af79-cb92e75fbf1f"
+          },
+          {
+            "name": "ponctuel",
+            "dataType": "int64",
+            "sourceColumn": "ponctuel",
+            "summarizeBy": "none",
+            "lineageTag": "fce896a6-03b3-596d-9c13-41be8864d616"
+          },
+          {
+            "name": "ouvert",
+            "dataType": "int64",
+            "sourceColumn": "ouvert",
+            "summarizeBy": "none",
+            "lineageTag": "9e1eeefc-8763-5f8f-9362-e38841303179"
+          },
+          {
+            "name": "absent",
+            "dataType": "int64",
+            "sourceColumn": "absent",
+            "summarizeBy": "none",
+            "lineageTag": "85d62991-2f71-5c3e-8f70-6ede6902fbd7"
+          },
+          {
+            "name": "prevu",
+            "dataType": "int64",
+            "sourceColumn": "prevu",
+            "summarizeBy": "none",
+            "lineageTag": "47a3593f-80ad-5f55-8948-bab2eb3a1c64"
+          },
+          {
+            "name": "saisi",
+            "dataType": "int64",
+            "sourceColumn": "saisi",
+            "summarizeBy": "none",
+            "lineageTag": "56750fa4-5183-5a53-9ca3-6dab60c7e022"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Interventions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Json.Document(Binary.Decompress(Binary.FromText(\"3V3Rjl25cfyVgZ53gcNuHh7Sb4ZhAwECZB/yFgTBWDsLD7CWgpG0L0E+IH9i5zf0Y5FlQCvhdtE8h9Ukbx6lkRdD30tWd1d11b/916s/v31+9+o3r2ST9P0WXn336vHl5en9p7/54eXtL8/v3j6/PD08fngI+6cfvXt+//TpJ//y8uenT396+/Ljy+c//uv32/b5f/r0+k9Pj29eP/363/v7f/LHx/dP//H657fvP7zc/Oz144d3f/vLv/2zD69+E7579Z9v37x+/+Hp589/ePvhl6eXT7/O9ukX++O7pzfv//5PXp5++fSP9dOv9Pj87vnTj//7u0tH+efnnx/f3ZxFwFmkcha5dJbty1n2L2fZL57ltx9+fnP7uSg4i1bOop1n+fVzSRfP8k8/3RwkgoNEx4PkLwc5Lh7kh+c3NyfZwUn2ykl22keiF0/yh5eP/2t8vxI4THI8TNi+nCZcPc7v/mQe5wDHOfBxwvbVcX77+vXHv7x7+PH5p58+/vXl41+t420njnf1Yfv4Py+Pf/z59nwZnC9XPq5M/Ljk4nlMzCngMKVymNJ5mNJ/FhN0Pn+LjMN8/vuWb96Vw8ivh2GCTgDFQKgUAyF0nuX4cpZMA50AKoFQqQQCrxJIPNAJoA4IlTog8OqAnQo6AdQCoVILhJ38Svd/32wICqA8CHvj4a58Uqn7k7q9PGkb1hL8epDYfRDj8qQwoSHI3d8v+/IkmdAR9L9p9mVJeqEriDSkKdzqLMUJnUHp7nGs2iztF/qCRPuWRWZpltL5puDzzzilGXUekI4JDcDuUJqlfL74/6Y0Y9QA/fWzhTZlaicgVLQ5tgmtgHQPO2y0OcKEdsBxGnDIhKagdKOnhTeHdrYEPzx//Mvrp4fnNz8+v/t0mOe//991+kWI3YWOCUFHnNAU9H9S5jUKoUxoDPorUPsSBdkmNAfJ4xIFCRNag/7W07oxQWQqX1CIRVsQndAX9IPoTdEWJA7rCoLxBdtoRVqQfUJPwBikm2VakDShLeivnm18keMCL5Bpgyc2vuQJ7cDRX3OaAFMmdAM+JVnQbUIz0P8omwCjYUIj4AEwKhfagDh97GQAjGp7xf/V7//7Nw+P799/+gX/UfcSLKj8CmCYippw5KkVf2TelaNcqPfZ5FPkK2xC3i5U/9FR+6C825TDhW5gPcbQLt6yTGgPGLWoXb5lnUAdFCdOJ+Q4oVEoPuVb3id0Cf2jDhOScpogHuofQpmQlI8JLYJ2w6sBQXlCf5AcRJ4hl7lUQaEiTNkm9AfRh8UJJUzoEWL3bQH4UmQCM5D78eX2zogeF7oENqW7d78G5hUSzRfahjB9Hm1eIdEygSgoXjyoxG2CisiFB5UYJvQC/QhqlWgSZcJuQXKhcCTqZL5gYxVpEuNUCRFPFC1xn9ADMD4UG2JiOt8GMPchqCyOxGNYL8DcKEQQkyf0A/0SYhNiyoRm4HCZAsi+TegFvn4BmHs3socJvQDjNODSlLRUQ8C8ROW40A4oX6/WT8KZ96rkCQ2CzzablDKhO2CM129KN922Cd1BdJivKfQbGEMSUAkchYYDns3B4TMbUOg44NkeHE7qG4W2A54twuExGlDkO+DKEqTuK2PhiyLbgUFrBUxBgSLPAdfW4Oh+lA10yXe5Y2yhS5nQFojPtrRCZ4ExDMHBvCv7fqEjYGtUcn/Dc3t59jRhjSA6KNd0P+7Scsi+PHteQDjUz0nZpdpeprYDXCZUod+AZ0uQPKYDCg0HxmwcM0cBCv0GRlkObUwAgoYDZaBBVHGgdRSZDyzeHhgAhLwHXJuD4sTqKHIfGMQcXD6NDTnIf6DaI8Tl8BRBUJ7QN/js6ii0IfBcQOjf1TMvUUSOUa4LCOpjehORQ9Qgf1Ju2RZDutAuyPSZtHFlYjgmMAXJZb0thjx5qYDJ4URoOeDZG2i3p8pNlRah28DancFtlRah2cDaPIGNL9BtwJMm6HdOsPEF2Q24dgLZS0UQkemAazvQvx1hAQxyHaj2Ag6qAULJaYIOsiFYnEEwIQe5EFR7AV3PaS1CA4LVVUXWDUI+UYM2kZkkaESmUK59wOGij47HPtV6qNBuy5Em+A4xbotRoh3HhR4g3cdCToSeBJ4tgXTPN+ySDZoSeLYFyUl0E6ETwZg94/r37A/Pbx5+fHr4/PP7jcQxT3F/aTjmMe4vCMc8xp1l4JhnuLf4G/MQd5l8Y57k/0XojXmy+8y7aceSpaNu2sFk6ZSbdjBZOuCmEUyWzrZpBZOlY21OgMldJdqcgJalw2yaX1/E64UaQB4za0f78UWDvAoYhjxKnXDi9UXKhAoYCnstUHtA5fY1RryeVIBRtsVeY0TpSQUWZZTN44nXGLF5UoFGYb/Gif8aI2JPKmgpOmjT5ExZjyg9qcClHG5wSRoYIXZPKmApic/udeGniTyI15PUeDJPjU878CBKT47Gr52nfXUr0IAiQCpFgORBMt9moAEVgNQqgDJIO3ICaJCHuFZQX7dBap4TwIL8w7UC/Bpmlvl3FlfZejGWTqo8cTGWDqk8cTGWzqc8U3EtHU3ZXGEtnUrZXk4tHUjZXk4tnUXZihr3FEPZjCIrJ1CeQJGlwydPoMjiuZNncGTpyMlmHLm3tMl2aFk6aLIdWpCcMFSAPqSZdfAttCAl4SDWgdOQIAmhK+eQu14ugCX5POkQ8kzmGmBJmUA0ZIeOBIkEB5ENJGoRBRNVqQaZK1AxgQOFELlyC5k+4kXhQ1VmIXaKNkuPaPMWOFDkUJVH2KeKhQzkQGFDVc5gn9nk2sCBgoZcSQPlNyEoZMiVOMgePQhKGaqyB7y5A2mWhRKGatxBNwfCbzhQtJArddBVj9xhqP2J27F2nn3r7Vg7yr75dqydYt9cVa0dYN9WVa2dXd9YVK0eW99eVq2dWH8CN5YOqz+FG0vn1LcDx8oR9e3AsXQ6fTtwLB1M3wgcS2fStwLHmTh6c6DO3hGjAYnGCVRB7Pl4bCDR/QJdkBYEEk0TKIOuD8TCERRmWuULysx+0MaRfJ4u6D6GsqUmAQWWupIFXbTmLY6glFJXqqB0FVgGkKCA0ipPMNVOwIYNFE7qQBSQhog2bKBgUleyoGtQAmADxZK67hjw+w+USVqlC9JcrY+JHCiN1JUv0B4YN5EDxZC6rhpwpe0BhY+6rhl0TREt4ChTiYIQSPcC+k6NIQpY9wI6TsnAYBTublSAvlM6MF2o0+LFuDlIYzI0w+agL4kEJDkZZlEtrCIMqU4GpVnSRFkBSU9c+YVCL8KQ9mSQAV0hQQ2Snri6BnXNIEyoQcoTV2ahq5I0oCVPoBUS17otIMnJqD2EwkIOJDpxpRUiXZMVSphALXSNSgFuFJmaUcnCjaITuAQHNW8occLuQdcGmIkcZb9AJRxTe8Zb6ChpwuZBZs99yzFh78Ch6Sh5ApPQ95UC2FEm0AkOgkXZtgmbB12OJgZ0CHKLduUThL2aLsgt2pVO6Fq8s4BDkFv0uoZFN7ghyC26yiRkt9V0ig5FkHt0jVX4Zgo8fd/ehBVBbtIONEMw7s1GQhVBXtKuVENXZ4VQJU+lGyg+WYJEKFWuQSYFeJy4LUiVUiUf1lsaESRLcd1SKA47VYLEKa5GR2xfB0HiFFdGoWtKZxZhSJviGk2Q2FsjgqQpw5YVGNu4gnQpg1yOKM6+glQprkxC50dhQweSpdTIBGaSAqt/FyRMcWAUSPFCCDry1IB7Uv+O5CmulMLBpgxl3yYwCu3xde3gsYelUysbwWOXCYQCW/Mru05gExJd8yt7nLCZwHcllX2fsJvg4icne5qam8DxcpD9mEAqdArNbPjIE0gFZa8dyl4mUAo7VcwoyM/alVBIXPs4QX7WVTohzjTltpED+Vm78glCXzIU5Ge9bgICwA3kZ+26nSBk9zhBftauywmFrokXZGjt6mV0sM3jBBlaD4pByLTbgSQnk3gDUouOJChV1kD5rr1d/gLm/UGiFFcegR6rKUiS4koidMrnbgovRXoUVxIhcqW+CsPLx2wksORaCtPLPTmEg84UKowv92QRDn7hpTDD3JNJOMhEoSIZiutKQhfSW7ihSHUyKCCBtIuoSHTiyiAcVLWWIr3JuknGFmqUCewB37NXYUz5mHUElrmDwpzy1Dh4Zy+0BhqOwPjyYwwzEjhAAgPMl6UUTCCB+eWejEJk2wQpiit3dTsq1NgQDeneQpgNIEGJ66NiEQoNSfK9xSIAJCkT2ATl2wQpDFr3XFDommBbsAGT1tMglyDS5Fdh1LonoVDochOF0eqefEIhT65grHppFO8zykWyBl6R5bXrRoIHlCDH63XZBfOmIPFJlVuIbl8yik5LkQzFNTQhkosupEJxZRGUnqquSIQy1O+Ib9WoSJUyiFiguT0ojFr3JBfYG7sKs9bHpDCTuEOFUeuezEKnGNAEFpi1Xhpn8oxrX7jbI4p0KusSDQawIJmKK81Q+MsjinQqg1YVAmtNV5FSpco2xJUgEkFLnsBA0F2AFSaw741jYZJUhZ5opTCTPdGpFdKiuwk2MJJ9jEESwxZYYRZ7bpx2Mx6BxN1UVBjNXhonx1yzU9bKu6Jg9kGLDpmFPCiZvUpPRDffYJphhKK4dlfKoqsdsIAH5bW78hXCR5k8ga6I7D0UhWHtnmTFweUjYU67J1Wxk4UtMKbdk6Y4HDoYGNPuyVMk+gqjwpz2QZsPtA1GRZbZrvyEkjdRFDlmW+TEV7/77988PL5//+mX+0fdSbDK+thT1pv3IyIhi2s6g9LvR0RKFldCYufPiiOSs1RJCZmppjeuR0R6FtfNhsSWeUWkZhmWuECi6yNMa/dkILTH3/imsIowqH1Z/uG2sIowp33ZvQYbN2BQu+daQ9d0zsYNpGNx5Ruyg0A4IjGLK+mg5BjRiNQrVcbBYWfxoAfERaRnWXfjwYQSFOBeZRx05mDOgJJ8f2ZJFpiUCW5JfDPgCMPbj8ZZL1kixaIdI4xz99x2cFARR5jp7rnv0FU/WuCCQt1dOYXYcwoTSFCC+1BKgW5/GlGg+6gdCIoyMqI0d1dCgQ8tyEnblVDodOgC4JIvcArsWICupwxgS5m8EkEbCUeY9D5mKYKzIx9h0rsn1UB3RI0w6N2TacjsEMWIzLQtmoE2oO/S3dxiCbLSHrQBQZoFI4XKoABokndERIIUV4bhoFdZSI/iuvTQVSze3gskPamyC+vVWEh7UmUX0vJpJREmvnuSDULP9okw8t2TcEh8D6IIc97HxDvffrHkq4P88PL2l+d3b59fnh4ePzx8nrJVT7PZswip4InwF+qO7tMZULnZAwqpYIx8yzeSpt/VheG241kYutmTC6mAjzDzf8rFs1hAutnjCqmAkPRT3LXttLaz3KDpZk8spAJDwoehOrq2He0WYjd7jCEVKJJ+KKpOktuOYgLrZo8ypAJIwjT3u/rSmei62fMLqYCScPfwhAtL9hBDKoy49DPiNTLmOgzZkwypkOLyLZVMgqGajUgHCkVQQITQeDx2klAHCkVQMYRKxdC9oVf6L9EtDEVQG1j0OG1g89V7sPFQJ4LSIFRKgxAdRZU9oBNBeRAq5UHgafJ35m0p4ULrEKY3QreXpciFRkGmF9LGXSl6oSUQxya7566UOKEnqHrv9FRoZV+gMeivcEC9VtKE1oCAnFbBVo4JjUFt/aujOit5Ql+g3Wex8aZM6An6z3KDN2HbLnQEnks7V/EmbGFY8d+28NmBN2GTC9W/jvQW68CfsGl7R2Cejk/z9CBO2OKEtmDvLnUMwAnbPqEpqNn09NyifbvQFYibQminXqI9XOgUwvQvHbhCu0wgELIH1xN2ndsrXJ5NW1Vb2OOFXiG7IVEiVnFh3yd0Ckf/B3Vbxu1pQp+g3ZyVUcbtx4QuwQ2A8oQ2IftMDcJeJrQK/bwoAJy0XWgXZKBF9HUASmECddB/hUz4STKhVRCXoUFIeqFN8LPzTTT0SXEqk1B4d0e2MoFIKD61m4RtApmQXVQ5EsKEBiF19263ceZBLrQHOn1OZWSaB12gNehXsdhB5yFe6A12x8XIjtJNwn6hPfC0Lusp3SSkCS1CfyFqwU04zjcI39TUdF3oQQWgPKFl2LvPYgNQWaBhOPiSA5FtQrvQz2UZgCThQrMga8pzRKS9W6DJplK3asoGINEJHUJ2mLRJyhMaBA/CVFLp3EngsiPc23NsE9oFcSrfjjCBUUhOkzc55ELbsE9/pa3y7dAJBMLuMmmTI06gEAj7SGaxduwXWoTiNt0tNPg50tRlBCL8HMfU3mDnwk2eID7qr6EB3JQJDUF02iqVvE1gEGJ3JWDBTQ4TdEYEZauJN1mmKo2oYhyV42xXQDD08FO0qeQLvYG6OZER5TkqZVhnEIxLxCR4VLfJUiMhFm2qYUJj4CHHUehksPh2shEYAp0LjoEkj1PZptC2wJNJyD571wp9C8a0BspFIGReUG0PdKR17HUIQuYF1W6Bp6RKVAjKC2wqRBfKR5GTgWvrcPAFOoosDBbfWzbgCDoYeHYN/XNd8+rkNIFKyD4TN83HhHUE5etzNOepQqPMuyu5XOgOjpE54j21W9kmdAvJR1ut0L8gDZxXH07LPQpNDcbIj5jTA+hq0EoskAQ7jNmPCUrQ6aAMlLns3dyjiVHI92BoT1E8Bg7I88CVf+hvZA3QQo4HruSDdI/nAEblCQ1E6a4lAEaVqVvOmYpJERofLK5IMuyGkSvVoJ0F6spcRK5UrjsLTrrrGI8JvYQ6CXdizBf6id3PT5S49xNjmdBN1GNRrhdxERofePIP6mLtFqHPgacuKfOHcBFaHPDJBqag1wAc6HDgyTQwHA5syEEWB65KpOIzSYjI08C1EyCQqABzkLHBUHpBPXZ/InI6cG0OdpdFn4iMDoauNhNKAxuBysJKpRNxEfcVsNAaQ3R/2QrN0URrxyo0RxOtnajQFk10b2EKjVFFi+cotGcTrR2h0J5NtHp6whm4WTo4oRle7i0zoR1dlo5LaEeXtZMSGuHlTEjCl5+lWQV0K7osnZdwAlyWjko4AS5oHh1S47esD+0zD1pQv1lB+3AM0rq2v8BoThsqCPlNbr134Pu1FxmNbGVrPJbnal/jg4ymtVIBRwmDluBa3180qJUKNIoM2hY98W6hoaZUcKQ7tL6ruAfvFhpnSgVIxC95QzglMppkSmo8lSdne+I1BqAiFVCRY2a1Yr++oIOUSgcpedB2Qfsxlo50agSRpdOcWkFk6SCnE0X82hlOJ9DwruKbzqDj2slNzXC4dGhTOxwundd0AkdWjmpqw5G1U5oacWTtgKZ2HLmzbKZ2XFk9lukEkqydyNQKJGuHMTUDSdjShKlj1zFM+/7tmDBz7OpyDSBBc9MKpoc88wwWkJTzU9NQBgmnTgAJsud3HZNG+nQuIGt+11Fp12MLUANZ87uOSyMbNZAtv2jjNI5EWHfxCiaQIE/+6hj4WIokNZEF2fNXp8J5LW3RLdYgm/5BU2GlYA0y6B80ExYa1uSpQ+HIOsddRXqewNCl0zzPYOjSQZ7NGLp4hmc7ZN5VfGc7Yq6d3NkIkEuHdrYC5NJ5nWeAZeWozjNAsnJK5xkguauAzmZgWTqbsx1Wlo7lbIeRu0rkbESVpcM4W1El7cNGxudNmk+gSkrnZ8Z0gWfho0w6ps6RiSiTJ8ySD/bID0U5uU6SE3shJaDQpuogeZspnDBRBcU1VcfI6oYqDCVbQKFN1aGyLtaroLgmVxmxA3GEopqq8+J95hqHjSIopcl1QuwgXAsolcl1Sty18GChCEpkcp0RF3KHtXiCezMYrh3e3gyGa+e2t4Hf2pHtjeB3X2nt7WC4dlB7OxiundF+AgzXjmdvhpF7S2Y/ASwrh7KfAJZ7ymNvBJqlo9hbgWbpFPYTwHImgN3Ue05fzr7HLPYzSCPxwpS4vJqTYN6MPLJP0BnvPfhpwoykCyPiY+bOigkzKNlz0ICYojQQFOfpOh/umnJbuFImyIwPPq6g0E5XlXGhT+8ExXW6joS7iEYAI8gW03UszFYWCLLBdB0K0zXegiwvXWfCfdadJm4gz0vXkXCiSgkEeV66DoSV6tspiOB1HQeTV2cF8bvNFrfTC10bChHh6zocFv7sDjG+rnLhxJdDCKJ5XWMw6B0U4nld1cE7W2QniOZ11Qc7QCGieZsz87hKzsKAFcT4DvK25cAKInwHTYJ3GozkCc4SXWNTACNlwvg38m3uJG8T5MGRbGsnOUwwkeizIzJxJMu95VeYMJJ1qo0EheDJcaqHBIfgyfsE8S9fRicof73qviuOa9cbC0hQGPu6zhIISPKwmS/Jot4EktIpCKY7MrBaFBTC7joDplv7CPIadZ0AFzLJg8xG1x0AG9iCzEYXHv/a4ILcRl3nv9IzErKhBJmNus6AE91gQRGPi+fA4XsNK5rbKWJzq9NgdROmcCwXFNG7DrNg0sqfhYiK2N1hzhHCwURF9K7rKJgsfFCYeLhuvNktKCpMODwGSrf5czuF8YaeSuFMz2xTmG84ZhisNGRBhG91IOxobcvpvxSFHFbnw9tMXz8bWvICxsORLeRWlHjoOiw+qEoJRVGH6wadGTADkw4958RC97pTmGvoOSiOdDpIYbDh0Thn5db5NI84hWGHngNktkecwnBDT2VwZ6Vv4gpKN6xNi7sPUvgdC0o3rA6Lo5tKSinAkieIhRMbWEqnIzG3rGQRSIrMSF3HxnzzUYV5jbvjORKfLlIY2ug5PT7IPgwKUxs9R8cHmxtSZD26ruWweQzEErsKiDNdhaeIE3Z1GFaqEYMiOniQmUSmoCFig6sT4sPNEy6wzO4UkcGuE2P+gqzC5Mk0UK96OPRdMI5yjMUEqe+CeZStcmKSmqKT3DPBBmZUloGmBl27wCb2IBJ56FyZrLdQlFbpqjrO3IRwRVmVrpJjoRutKgqrdB0i85dqFaVVDgquyyysiTCycl2XCQNsIgytTI2CXQewIc39IgyyHGlOTA8OjzDGMk9xBWE0PhHmWZYhE3OKti+iOMtBLhSssV9EeZauRhR8rIko0NJ1tuxg4h1RquUgJ4pEgpoyYZpMN/GOMNVyZJhdYUvEIwy5THR1dTAKM0bHEmG+5RhNMmX7KMJ4yzFjZUrbFRF3PMikmJWaFBF17GpSzDdfjYg6dh0se0Ah4ourw+X91UoRqRY2IgbZdbT8dc+lJHSE+ZWegmS6K16EcZWe1hSZqtmLMKmSrz4ORr1FkYZHGFTpKT3u3Fm1oQTRxa5mFPxopIiiKV3HwoeDvWpE+ZRD9cZKNvaOKLDSdVK8s128I8qrHBpdx89CjzC/clmziltkgdGVY5wqKKK9CJMqPa0q+HarEUZV5sZp3fStCRtnYHalp/w4882CIgqsdB0Ld6VAWbCCEitdh8J8WEGBlYPMia9ULyaMoIDKQSPhTIGRPFVeLBwYKRO0xZEPIzCb0lNarHQ/hwjDKY+B43mPNIgIIyrHxNcZGjD96iQ/vLz95fnd2+eXp4fHDw+fK9YKmtjWc1qZD+u380iS7KD2GrSdzkQZ25FOK+NW7R+3Ej4qE2psXzqtjFy13/GhpnNvO8st3tjmdFqZTSrVLOHqp2Kgjm1Rp5X5pPbPJ2syqraT2NBjbyBoZcan306U2D51Vz8oG5HsxQStDP60f/Cn3fcHoJC9oqCVoZkyBZWRCUIFHKXysHVrEfuPYiKOvZuglbGS9o+VWr9kzU3mvZUF7X3n2hVBe9+5dDHQ2HeuXQe0Np5LlwAnGs87Q/8TrejSwH+m81wa89vBZWW4b0eS+0N6E0gKgPpQeb7CMfURvkWSAlAdcy/KlK0bw6UrSFIApkvlnbpIULQJRS4iSQG4LpVnqnu2X2OMLuJGAcgulVqRONs/aLhRALRL5anqdmyuSV4u4UYBMC6VclE8JW0XcQOAuFTeKmLYnbJwA6C4VMpFKWvhxr4BDNdKn6tUz41//z8=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "  Lignes = Table.FromRecords(Source),",
+                "  Types = Table.TransformColumnTypes(Lignes, {{\"mois\", type text}, {\"arret\", type text}, {\"site\", type text}, {\"ordre\", type text}, {\"echeance\", type text}, {\"date_cloture\", type text}, {\"cause\", type text}, {\"du\", Int64.Type}, {\"ponctuel\", Int64.Type}, {\"ouvert\", Int64.Type}, {\"absent\", Int64.Type}, {\"prevu\", Int64.Type}, {\"saisi\", Int64.Type}}, \"en-US\")",
+                "in",
+                "  Types"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "OT dus",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE(SUM(Interventions[du]),Interventions[arret]=Coupe)",
+            "formatString": "#,0",
+            "lineageTag": "afee84f4-cfc7-5712-8a9b-48909b4aa763"
+          },
+          {
+            "name": "Clos à temps",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE(SUM(Interventions[ponctuel]),Interventions[arret]=Coupe)",
+            "formatString": "#,0",
+            "lineageTag": "e7fd26e3-5b1e-55b0-8fb6-561dfd5de2a9"
+          },
+          {
+            "name": "Respect des délais",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE(DIVIDE([Clos à temps],[OT dus]),Interventions[arret]=Coupe)",
+            "formatString": "0.0%",
+            "lineageTag": "b3aa62ad-4401-5c07-97af-6814bb123ecc"
+          },
+          {
+            "name": "Hors délai",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE([OT dus]-[Clos à temps],Interventions[arret]=Coupe)",
+            "formatString": "#,0",
+            "lineageTag": "51a0e6da-7d8e-5c24-a0dc-955cf4955f33"
+          },
+          {
+            "name": "Arriéré",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE(IF(HASONEVALUE(Periodes[mois]),SUM(Interventions[ouvert]),BLANK()),Interventions[arret]=Coupe)",
+            "formatString": "#,0",
+            "lineageTag": "da11cab6-1d96-57d7-b077-53c71ce7f920"
+          },
+          {
+            "name": "Heures prévues",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE(SUM(Interventions[prevu]),Interventions[arret]=Coupe)",
+            "formatString": "#,0",
+            "lineageTag": "43727693-174f-5361-a00d-3072e9f4deb1"
+          },
+          {
+            "name": "Heures saisies",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE(SUM(Interventions[saisi]),Interventions[arret]=Coupe)",
+            "formatString": "#,0",
+            "lineageTag": "b818a64b-0eb8-5ac0-b0be-9585615a9107"
+          },
+          {
+            "name": "Écart heures",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE([Heures saisies]-[Heures prévues],Interventions[arret]=Coupe)",
+            "formatString": "#,0",
+            "lineageTag": "a169add4-f5aa-5fdf-b6e8-8cfa474b6fd4"
+          },
+          {
+            "name": "Sans pointage",
+            "expression": "VAR Coupe = SELECTEDVALUE(ModeArret[choix],\"Fin de mois\") RETURN CALCULATE(DIVIDE(SUM(Interventions[absent]),[OT dus]),Interventions[arret]=Coupe)",
+            "formatString": "0.0%",
+            "lineageTag": "f703188f-3b7c-5eea-b5d7-c4107dd9a97f"
+          }
+        ]
+      },
+      {
+        "name": "Sites",
+        "lineageTag": "648486db-6ab4-5382-b8d9-8b1a7373442e",
+        "columns": [
+          {
+            "name": "site",
+            "dataType": "string",
+            "sourceColumn": "site",
+            "summarizeBy": "none",
+            "lineageTag": "2a760f8a-1240-5f17-977d-a653e7006410"
+          },
+          {
+            "name": "contrat",
+            "dataType": "string",
+            "sourceColumn": "contrat",
+            "summarizeBy": "none",
+            "lineageTag": "7ffe79d3-9382-5e4b-97e1-8a6d85c4f2a5"
+          },
+          {
+            "name": "seuil",
+            "dataType": "int64",
+            "sourceColumn": "seuil",
+            "summarizeBy": "none",
+            "lineageTag": "86a930b4-a3fe-51b1-bcc9-7f141f2e099a"
+          },
+          {
+            "name": "priorite",
+            "dataType": "string",
+            "sourceColumn": "priorite",
+            "summarizeBy": "none",
+            "lineageTag": "7d768960-d441-5fcd-a6cb-269b6d6da6bb"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sites",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Json.Document(Binary.Decompress(Binary.FromText(\"i65WKs4sSVWyUvIvyk1V0lFKzs8rKUosAQq4FpcA+cWppZk5QJ6lKZBTUJSZXwRR7pFYCqRrdeD6fTJzEovxGWCAakBwSWJeSmJRCrIZjqU5eakUmuGZRqEBAZl5KCb4l6aSbIZb0eFVaD4hxxjnDJKNwYiXw51FiUk55LolFgA=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "  Lignes = Table.FromRecords(Source),",
+                "  Types = Table.TransformColumnTypes(Lignes, {{\"site\", type text}, {\"contrat\", type text}, {\"seuil\", Int64.Type}, {\"priorite\", type text}}, \"en-US\")",
+                "in",
+                "  Types"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "Periodes",
+        "lineageTag": "3c56c328-dad3-5f7e-a560-54b45019c408",
+        "columns": [
+          {
+            "name": "mois",
+            "dataType": "string",
+            "sourceColumn": "mois",
+            "summarizeBy": "none",
+            "lineageTag": "d02d71cb-5cd1-5ab5-9a4d-ea3c21744525"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Periodes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Json.Document(Binary.Decompress(Binary.FromText(\"i65Wys3PLFayUjIyMDLTNTBUqtVBEzLCFDJWqo0FAA==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "  Lignes = Table.FromRecords(Source),",
+                "  Types = Table.TransformColumnTypes(Lignes, {{\"mois\", type text}}, \"en-US\")",
+                "in",
+                "  Types"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "ModeArret",
+        "lineageTag": "5a333042-55c9-5c01-8855-37dfb5ec641d",
+        "columns": [
+          {
+            "name": "choix",
+            "dataType": "string",
+            "sourceColumn": "choix",
+            "summarizeBy": "none",
+            "lineageTag": "df9bb472-ffe4-5e39-993b-c1bbc545ce88"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ModeArret",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Json.Document(Binary.Decompress(Binary.FromText(\"i65WSs7Iz6xQslJyy8xTSElVyM3PLFaq1UGIBxTll2UW52cWpSoklioYmirVxgIA\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "  Lignes = Table.FromRecords(Source),",
+                "  Types = Table.TransformColumnTypes(Lignes, {{\"choix\", type text}}, \"en-US\")",
+                "in",
+                "  Types"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "Controles",
+        "lineageTag": "c7ce509d-18f8-5401-bc5a-bae8b2a91626",
+        "columns": [
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none",
+            "lineageTag": "5f424d20-8781-597a-ae92-970e08639673"
+          },
+          {
+            "name": "id_ot",
+            "dataType": "string",
+            "sourceColumn": "id_ot",
+            "summarizeBy": "none",
+            "lineageTag": "5c96d03c-b9aa-52b6-939d-41dc00a735db"
+          },
+          {
+            "name": "motif",
+            "dataType": "string",
+            "sourceColumn": "motif",
+            "summarizeBy": "none",
+            "lineageTag": "e62515b1-8c35-5c88-bf09-6e79561c9284"
+          },
+          {
+            "name": "site",
+            "dataType": "string",
+            "sourceColumn": "site",
+            "summarizeBy": "none",
+            "lineageTag": "41f0b04a-2480-5710-acda-674b95ab4132"
+          },
+          {
+            "name": "contrat",
+            "dataType": "string",
+            "sourceColumn": "contrat",
+            "summarizeBy": "none",
+            "lineageTag": "5aa694ec-a903-5069-890e-63625904c667"
+          },
+          {
+            "name": "responsable",
+            "dataType": "string",
+            "sourceColumn": "responsable",
+            "summarizeBy": "none",
+            "lineageTag": "ca8157be-5065-5e7a-a728-de5eea2e62f7"
+          },
+          {
+            "name": "statut",
+            "dataType": "string",
+            "sourceColumn": "statut",
+            "summarizeBy": "none",
+            "lineageTag": "e2d69781-e568-50a9-9d25-c390a353fd51"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Controles",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Json.Document(Binary.Decompress(Binary.FromText(\"1ZnfatswFMZfxeS6A/05lq3eja3bCoOUrndjDMVRiMCRjSyXwhjsNo+SvYZfbHJaqL2WTYMFnfpSlo9/HOt8n+H7/G3RNb2r9OJ8cWm9drfaetPYbnG2MOuvjQ/ry5tXhFARVnaNN5uw8skr3/usaqx3am0q3xinw/3O+LHQsHdqVY8L9zuORXrd+bDidNeG8sf754urWlmzMZUa3zkWOBYeS/zIjO2868fC389iKUFOKQNNqBIYbP8IN6N6AnQ9HDbDwY3ldf0fgHKYAA37ajsclK101vRZtVW7NhS9VbVZT7r3zg0/bYLmQckmrG+bflU3NtN3qvKPcB9NrboZ28UzZBd3bd0Y/xRsXynnh8Mc6oPuw+N/PHDLm2w4PDwb+SXfh5aF12dr3WVe79ourkPPw8zOVWqY2ZlKCyPDNYG535I1rt3q2tjj7lMiXau2dU211btwpH9vE6FTLVCmMzpTqy7snAzb0u30X4/zKegomQtD+IKhftYdOf913k4CKKMAX/e1TdNBVkYBXm6S0PEiiu7K2AilPwUgsIjxSHf8QET1L9osT8GY51GMb7YJGQVEMcb/sp0CsuBRkMnEevZnhFGsSx4xzOmkWlLcXkIJQewllEjcXkJpiV6sKYOIEUn0gVmB3kgoF/iNhEKO2khoDriNhAqOXKlFHjHG6ZSwYJiNpKTIjUQS/EYiJXqxZkRETEnKLjJS4rcTRgvUdsKYwG0njOe47YQBINZrBkXEGCcVmpzjdhQmGHpHYQXF7ygleQF6XZYR85IYUeK2FFnithROCtyWwqlAbCmc5bgFmzOJOLbjHNDbCQeO3k54zvDbCRcUtVbzgmCO8HiBPEHmJeYEmUvkCTIQ/BEtUIo5GAOKP0EG9gISZOC4E2QA5Aky5MgjWsgZ2vwOBOb4GATy+BgK/PExlPgjWpAcczYGMmGC/OUX\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "  Lignes = Table.FromRecords(Source),",
+                "  Types = Table.TransformColumnTypes(Lignes, {{\"source\", type text}, {\"id_ot\", type text}, {\"motif\", type text}, {\"site\", type text}, {\"contrat\", type text}, {\"responsable\", type text}, {\"statut\", type text}}, \"en-US\")",
+                "in",
+                "  Types"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Constats",
+            "expression": "COUNTROWS(Controles)",
+            "formatString": "#,0",
+            "lineageTag": "4c8f0e39-1f1b-5f85-abf7-41d81ab9f9bb"
+          },
+          {
+            "name": "À instruire",
+            "expression": "CALCULATE(COUNTROWS(Controles),Controles[statut]=\"À instruire\")",
+            "formatString": "#,0",
+            "lineageTag": "cfae7cc7-585b-507d-9051-4bf9d0c6caf1"
+          },
+          {
+            "name": "Écartés",
+            "expression": "CALCULATE(COUNTROWS(Controles),Controles[statut]=\"Écarté\")",
+            "formatString": "#,0",
+            "lineageTag": "a4268b10-d9a0-5603-a9f9-6b6d99685fe3"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "c397f388-b67c-5632-96aa-46ec420d826b",
+        "fromTable": "Interventions",
+        "fromColumn": "site",
+        "toTable": "Sites",
+        "toColumn": "site"
+      },
+      {
+        "name": "e57dc1ce-85cd-54ea-9dba-28787071889f",
+        "fromTable": "Interventions",
+        "fromColumn": "mois",
+        "toTable": "Periodes",
+        "toColumn": "mois"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Interventions\", \"Sites\", \"Periodes\", \"ModeArret\", \"Controles\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
