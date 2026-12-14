@@ -19,7 +19,7 @@ Ouvrir [index.html](index.html) dans un navigateur après téléchargement ou cl
 
 ## Rapport Power BI
 
-Le projet [Vigie.pbip](powerbi/Vigie.pbip) comprend trois pages, des requêtes Power Query embarquées et des mesures DAX. Voir le [guide de vérification](docs/powerbi.md). Les contrôles de structure et de données ont été exécutés. Le rendu et les calculs dans Power BI Desktop restent à confirmer.
+Le projet [Vigie.pbip](powerbi/Vigie.pbip) comprend trois pages, des requêtes Power Query embarquées et des mesures DAX. Voir le [guide de vérification](docs/powerbi.md). Les contrôles de structure et de données ont été exécutés. Le projet a été ouvert et actualisé dans Power BI Desktop. À la première ouverture, choisir **Accueil → Actualiser** pour charger les données embarquées. Le rapport complet indique 497 ordres éligibles et 83,1 % de respect des délais. Filtrer mars pour le scénario à 90 %.
 
 ## Rejouer les calculs
 
